@@ -1,0 +1,92 @@
+body,h1,h2,p{
+    margin:0;
+    padding:0;
+   
+}
+body{
+font-family:Arial,sans-serif;
+line-height:1.6;
+}
+header{
+    background-color:#252627;
+    color:#fff;
+    text-align:center;
+    padding:1rem;
+}
+main{
+    padding:2rem;
+}
+b{
+    font-size: 18px;
+}
+.profile{
+    display:flex;
+    align-items:center;
+}
+.photo{
+    flex:1;
+    padding:0 2rem;
+}
+.img1{
+    max-width:70%;
+    height:auto;
+    padding: 10px 10px;
+    border-radius:50%;
+}
+.photo .img2{
+    max-width:70%;
+    height:auto;
+    border-radius:50%;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+    border: 8px solid black;
+}
+
+.name{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.Job{
+    background-color: rgba(32,65,76,0.2);
+    border-radius: 10%;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+footer{
+    text-align:center;
+    padding: 1rem 0;
+    background-color: #04151f;
+    color:#fff;
+}
+@media screen and(max-width:768px){
+    .profile{
+        flex-direction:column;
+    }
+}
+.container{
+    width: 80%;               
+    margin: 20px auto;           
+    padding: 20px;            
+    background-color:  #d4e5f9;
+    border-radius: 8px;     
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;  
+}
+.container1{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    width: 80%;               
+    margin: 20px auto;           
+    padding: 20px;    
+    flex: 50%;        
+    background-color:  #d4e5f9;
+    border-radius: 8px;     
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;  
+}
+main{
+    background-color:  #c8c8c8;
+    /* background-color:  #00ABE4; */
+}
